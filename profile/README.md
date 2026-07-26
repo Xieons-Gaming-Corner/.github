@@ -5,10 +5,10 @@
 
 | Name                 | Role(s)                                | GitHub Profile                                                   |
 |----------------------|-------------------------------------|-----------------------------------------------------------------|
-| **Xieon**           | Owner / Founder / Lead Developer #1 Staff     | [Xieon](https://github.com/Xieon)                              |
-| **Ashke**           | Full Admin / Co-owner # 2 Below Xieon                               | [Ashke](https://github.com/orgs/Xieons-Gaming-Corner/people/Ashke0521) |
+| **Xieon**           | Owner / Founder / Lead Developer     | [Xieon](https://github.com/Xieon)                              |
+| **Ashke**           | Full Admin / XGC Operational Owner # 2 Below Xieon                               | [Ashke](https://github.com/orgs/Xieons-Gaming-Corner/people/Ashke0521) |
 | **TwiztidKreations** | Head of Graphics # 3 Head of GFX for XGC - Head of Eonix Region Card Game - Full Admin                  | [TwiztidKreations](https://github.com/TwiztidKreations)        |
-| **KajeTheCat**       | Junior Admin / Moderator \ Dev Ops Lead Staff Member         | [KajeTheCat](https://github.com/KajeTheCat)                    |
+| **KajeTheCat**       | Junior Admin / Moderator / Dev Ops Lead Staff Member         | [KajeTheCat](https://github.com/KajeTheCat)                    |
 
 
 ---
