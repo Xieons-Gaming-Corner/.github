@@ -70,13 +70,21 @@ We value friendly competition, creativity, honest communication, and treating pe
 | Member | Role |
 | :--- | :--- |
 | Steven | Pokémon GO Community Head |
-| Astral | Head Moderator — On Leave |
-| Mike | Head of XGC Graphics |
+| Mike | Head of XGC Graphics / Owner-Founder of Netrealmz |
 
 ### Legacy Staff & Contributors
 | Member | Recognition |
 | :--- | :--- |
 | KajeTheCat | Legacy XGC Developer — [GitHub](https://github.com/KajeTheCat) |
+| Astral | Legacy Head Moderator — On Leave GITHUB |
+
+
+### Other Collaborators / Moderators 
+| Name                 | Role                                 | GitHub Profile                                                   |
+|----------------------|-------------------------------------|-----------------------------------------------------------------|
+| **Nyxydragoness**    | Moderation Team                    | [Nyxydragoness](https://github.com/Nyxydragoness)              |
+| **QueenNirn**        | Moderation Team/Former DevOps                      | [QueenNirn](https://github.com/QueenNirn)                   |
+| **T3RAAAARW**        | Moderation Team | [Github Profile](https://discord.gg/xieon)     |
 
 We're grateful to the former staff and contributors who helped shape XGC. Legacy roles recognize those contributions and an ongoing place in our community. Members who want to return to a hands-on role are welcome to connect with Xieon or Ashke.
 
