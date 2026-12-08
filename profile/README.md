@@ -1,125 +1,146 @@
-# LANDING ZONE: You've been cleared for landing by XGC 🛬
+# LANDING ZONE: You've Been Cleared for Landing by XGC 🛬
+
+Welcome to Xieon's Gaming Corner—a community of gamers, creators, artists, and developers brought together by good games, shared nostalgia, and the things we build together.
+
+Pokémon is a big part of our identity, but we're more than a Pokémon server. From Call of Duty Zombies and Yu-Gi-Oh! to streaming, development, and creative projects, there's room to find your corner of XGC.
+
 [![Discord Widget](https://discord.com/api/guilds/829181609156411463/widget.png?style=banner2)](https://discord.gg/Xieon)
 
-## XGC Management Team  
+## Explore XGC
+[Community](#about-the-community) · [Games](#games--community-activities) · [Projects](#public-projects--resources) · [Socials & Bots](#socials-bots--ecosystem) · [Team](#meet-the-team) · [Support](#support-xgc)
 
-| Name                 | Role(s)                                | GitHub Profile                                                   |
-|----------------------|-------------------------------------|-----------------------------------------------------------------|
-| **Xieon**           | Owner / Founder / Lead Developer     | [Xieon](https://github.com/Xieon)                              |
-| **Ashke**           | Full Admin / XGC Operational Owner # 2 Below Xieon                               | [Ashke](https://github.com/orgs/Xieons-Gaming-Corner/people/Ashke0521) |
-| **TwiztidKreations** | Head of Graphics # 3 Head of GFX for XGC - Head of Eonix Region Card Game - Full Admin                  | [TwiztidKreations](https://github.com/TwiztidKreations)        |
-| **KajeTheCat**       | Junior Admin / Moderator / Dev Ops Lead Staff Member         | [KajeTheCat](https://github.com/KajeTheCat)                    |
+## About the Community
+XGC brings together people across backgrounds, countries, and gaming platforms. Many of us are Millennial gamers with a love of Pokémon, golden-era Call of Duty, Yu-Gi-Oh!, and '90s nostalgia—but you don't need to share all of those interests to belong.
 
+We value friendly competition, creativity, honest communication, and treating people well.
 
----
+### Age & Community Expectations
+- XGC's minimum community age is 13. Members must also meet any higher age requirements that apply to the services they use.
+- Our general community is not strictly family-friendly: swearing and dark humor may appear, but neither excuses harassment or targeting other members.
+- Adult content belongs only in designated, restricted 18+ spaces.
+- Follow the rules of the community, platform, and game you're participating in.
 
-## XGC Administrator Support Team & Moderator Team  
+## Games & Community Activities
+| Category | Games & Interests |
+| :--- | :--- |
+| Pokémon | Main-series games, Pokémon GO, shiny hunting, raids, trading, and collecting |
+| FPS & Zombies | Call of Duty, Call of Duty Zombies, Halo, and DOOM |
+| Yu-Gi-Oh! | TCG, Master Duel, and Duel Links |
+| Discord Activities | Who's That Pokémon and other community games |
+| Retro Gaming | Classic games, emulation, preservation, and archival discussions |
+| Creative Projects | The Shroom Slayer saga, our Breloom mascot, and community-inspired artwork |
+| Development | Discord and streaming bots, automation, tools, and community projects |
 
-| Name                 | Role                                 | GitHub Profile                                                   |
-|----------------------|-------------------------------------|-----------------------------------------------------------------|
-| **Astralflyer01**    | Head of Moderation                 | [Astralflyer01](https://github.com//Astralflyer01)             |
-| **Stephen G**        | Admin Support / Pokemon Go Community Manager | [Stephen G](https://github.com/orgs/Xieons-Gaming-Corner/people/r5guerrero) |
-| **Wrath-EX**         | DevOps                             | [Wrath-EX](https://github.com/Wrath-EX)                        |
+## Public Projects & Resources
+| Resource | Description |
+| :--- | :--- |
+| [Public Repository](https://github.com/Xieons-Gaming-Corner/public) | Shared XGC resources and documentation |
+| [Gen 9 Poké Ball PNG Collection](https://github.com/Xieons-Gaming-Corner/balls/tree/main) | Poké Ball image assets |
+| [Poké Ball Collection Download](https://github.com/Xieons-Gaming-Corner/balls/releases/tag/Balls1) | ZIP release of the collection |
+| [Black Ops 7 Tracker](https://xieons-gaming-corner.github.io/bo7_tracker/) | BO7 tracking tool |
+| [XGC Wiki](https://github.com/Xieons-Gaming-Corner/Wiki) | Documentation and project information |
+| [AI Knowledge Base](https://github.com/Xieons-Gaming-Corner/public/tree/main/XGC_AI) | XGC AI resources |
+| [Technology & Crypto Resources](https://github.com/Xieons-Gaming-Corner/public/blob/main/cryptotools.md) | Public tools, links, and reference information |
+| [Terms of Service](https://github.com/Xieons-Gaming-Corner/TOS/blob/main/README.md) | XGC terms and policies |
+| [Developer Credits](https://github.com/Xieons-Gaming-Corner/public/blob/main/markdown_pages/developercredit.md) | Recognition for developers whose work supports our projects |
 
----
+## Socials, Bots & Ecosystem
 
+### Community & Support
+[![Discord](https://img.shields.io/badge/Discord-discord.gg%2Fxieon-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/Xieon) [![Patreon](https://img.shields.io/badge/Patreon-XieonsGamingCorner-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/XieonsGamingCorner)
 
-#  👾 Xieon's Gaming Corner! 👾
-## XGC's Social Media & Ecosystem
-Stay connected via our official channels:  
+### Watch & Follow
+[![YouTube](https://img.shields.io/badge/YouTube-XieonGaming-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@XieonGaming) [![Twitch](https://img.shields.io/badge/Twitch-Xieon-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://twitch.tv/Xieon) [![Kick](https://img.shields.io/badge/Kick-Xieon-53FC18?style=for-the-badge&logo=kick&logoColor=black)](https://kick.com/@Xieon) [![Instagram](https://img.shields.io/badge/Instagram-XieonsGamingCorner-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/XieonsGamingCorner) [![TikTok](https://img.shields.io/badge/TikTok-xieon__xgc-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@xieon_xgc) [![Snapchat](https://img.shields.io/badge/Snapchat-xieon__gaming-FFFC00?style=for-the-badge&logo=snapchat&logoColor=black)](https://www.snapchat.com/@xieon_gaming) [![X](https://img.shields.io/badge/X-XieonGaming-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/XieonGaming)
 
-- [![YouTube](https://img.shields.io/badge/YouTube-XieonGaming-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@XieonGaming)
-- [![Twitter](https://img.shields.io/badge/Twitter-XieonGaming-blue?style=for-the-badge&logo=twitter)](https://twitter.com/XieonGaming)
-- [![Instagram](https://img.shields.io/badge/Instagram-XieonsGamingCorner-purple?style=for-the-badge&logo=instagram)](https://www.instagram.com/xieonsgamingcorner).
-- [![Discord](https://img.shields.io/badge/Discord-discord.gg/Xieon-blue?style=for-the-badge&logo=discord)](https://discord.gg/Xieon)
-- [![Twitch](https://img.shields.io/badge/Twitch-Xieon-purple?style=for-the-badge&logo=twitch)](https://www.twitch.tv/xieon)
-- [![Kick](https://img.shields.io/badge/Kick-Xieon-green?style=for-the-badge)](https://kick.com/Xieon)
-- [![TikTok](https://img.shields.io/badge/TikTok-XieonGaming-blue?style=for-the-badge&logo=tiktok)](https://www.tiktok.com/@xieonsgamingcorner)
+### Bots & Apps
+[![Aizen Suske](https://img.shields.io/badge/Discord_Bot-Aizen_Suske-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/discovery/applications/1105710749545926676/store) [![XGC Discord Bot](https://img.shields.io/badge/Discord_Bot-Xieons_Gaming_Corner-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/discovery/applications/1343569665758330940/store) [![Project Phoenix](https://img.shields.io/badge/Discord_Bot-Project_Phoenix-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/discovery/applications/1283043896334618667/store) [![SusSpore Twitch](https://img.shields.io/badge/Twitch_Bot-SusSpore-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://www.twitch.tv/SusSpore) [![XGC Kick](https://img.shields.io/badge/Kick_Bot-XGC-53FC18?style=for-the-badge&logo=kick&logoColor=black)](https://kick.com/@XGC) [![SusSpore Kick](https://img.shields.io/badge/Kick_Bot-SusSpore-53FC18?style=for-the-badge&logo=kick&logoColor=black)](https://kick.com/@SusSpore)
 
-Greetings from Xieon's Gaming Corner! We are more than just a gaming community; we're a diverse group of gamers, hobbyists, artists, and developers united to create memorable experiences. Our community is supported by our dedicated staff, and we appreciate any contributions from our members.
+### Code & Projects
+[![GitHub](https://img.shields.io/badge/GitHub-Xieons_Gaming_Corner-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Xieons-Gaming-Corner) [![XGC Wiki](https://img.shields.io/badge/Wiki-XGC-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Xieons-Gaming-Corner/Wiki) [![BO7 Tracker](https://img.shields.io/badge/Project-Black_Ops_7_Tracker-F97316?style=for-the-badge&logo=github&logoColor=white)](https://xieons-gaming-corner.github.io/bo7_tracker/)
 
-## Cheating/Sportsmanship/Fair Play
+## Meet the Team
 
->* At Xieon's Gaming Corner (XGC), we uphold the principles of fair play, sportsmanship, and integrity within our community and associated games, particularly within the realm of Pokémon. While there may be debates on what constitutes cheating or acceptable behavior, we maintain a staunch stance against cheating, glitches, modified software, modified hardware, and the use of third-party devices, especially within the context of Pokémon gameplay.
+### Ownership
+| Member | Role | Profile |
+| :--- | :--- | :--- |
+| Xieon | Owner, Founder & Lead Developer | [GitHub](https://github.com/Xieon) |
+| Ashke | Co-owner & Daily Operations Manager | [GitHub](https://github.com/Ashke0521) |
 
-> * We believe in transparency and honesty in all interactions. If you choose to generate Pokémon or engage in any other non-standard practices, it is imperative to inform your opponent beforehand. This ensures that both parties can make informed decisions about their gameplay experience, whether to proceed as is, make adjustments, or opt out altogether.
+### Community & Creative Roles
+| Member | Role |
+| :--- | :--- |
+| Steven | Pokémon GO Community Head |
+| Astral | Head Moderator — On Leave |
+| Mike | Head of XGC Graphics |
 
-> * XGC adamantly opposes the distribution of illegal Pokémon within our community. Any such Pokémon are exclusively created by XGC for internal purposes, such as content creation or early model reveals. We do not condone the use of illegal Pokémon in official tournaments, and we strongly discourage members from bringing Pokémon obtained from our trade bots to such events. While we recognize the need for change within the Pokémon community, particularly regarding outdated tournament policies, we believe in upholding existing rules and regulations. Advocating for change should not come at the expense of fair competition or the integrity of the game.
+### Legacy Staff & Contributors
+| Member | Recognition |
+| :--- | :--- |
+| KajeTheCat | Legacy XGC Developer — [GitHub](https://github.com/KajeTheCat) |
 
-> * In summary, at Xieon's Gaming Corner, we prioritize fair play, sportsmanship, and honesty in all aspects of our community and associated games, fostering an environment where members can enjoy gaming responsibly and respectfully.
+We're grateful to the former staff and contributors who helped shape XGC. Legacy roles recognize those contributions and an ongoing place in our community. Members who want to return to a hands-on role are welcome to connect with Xieon or Ashke.
 
-# Public Repositories: 
-> * [Gen 9 All Balls .png Collection](https://github.com/Xieons-Gaming-Corner/balls/tree/main) / [Download the .Zip Ball Release](https://github.com/Xieons-Gaming-Corner/balls/releases/tag/Balls1)
+## Fair Play, Transparency & Pokémon
+XGC values sportsmanship, honest communication, and respect for other players.
 
-## About Us 🎮
+Our community includes Pokémon trading tools and non-standard gameplay discussions. Be transparent about generated or modified Pokémon and other non-standard practices so others can decide whether they want to participate.
 
-* Xieon's Gaming Corner is a vibrant community that brings gamers together across various platforms, genres, games, countries, sexes, ages, and races, and we are proud of our diversity because, at the end of the day, our differences don't mean anything - it's whoever gets the W that matters.
+- Respect the rules of the game, server, event, or competition you're joining.
+- Do not misrepresent a Pokémon's origin or how it was obtained.
+- Do not distribute illegal Pokémon through XGC's community services.
+- Pokémon outside normal legality limits are restricted to internal demonstrations, testing, or content creation—not community distribution or competitive play.
+- Do not assume Pokémon obtained through trade bots are eligible for official tournaments. XGC strongly discourages bringing bot-obtained Pokémon to those events.
+- Discussing tools, glitches, or modifications is not permission to use them against others unfairly.
 
-* We do not consider ourselves a typical "family-friendly" server or organization. XGC welcomes members of all ages 13 and above, and users 18 and above are welcome to participate in our XGC After Dark Section. The reason we are not "family-friendly" is that we do not censor things such as curse words from our public channels or dark humor.
+## Artwork & Community Creative Projects
+Creativity is part of XGC—from graphics and merchandise concepts to digital art, 3D printing, and community worldbuilding.
 
-* XGC is based out of the United States, so we must follow certain guidelines, and minors under the age of 13 cannot use our services, including Discord and Twitch.
+### Mike's Graphics & the Eonix Region
+Mike leads XGC's graphics work and the community-inspired Eonix Region project: a fan-made, Pokémon-inspired setting shaped by members' ideas and brought to life through digital artwork, physical creations, and other artistic media.
 
+### Xieon's AI Art
+Xieon experiments with AI-assisted artwork, including anime-style characters inspired by Pokémon traits. Mature artwork is limited to designated, opt-in 18+ spaces.
 
-# Community Discord for XGC
-For real-time interaction, spot the green, red, or blue usernames in our [Community Discord](https://discord.gg/xieon). Our management team operates in a hierarchical order, ensuring a smooth and exciting experience for our members.
+## Technology & Experimentation
+We explore technology both inside and outside gaming, including:
+- AI, machine learning, automation, and creative tools.
+- Bot development, streaming integrations, and community utilities.
+- Cryptocurrency, NFTs, and related technical discussions.
 
-Click to join the official [Xieon's Gaming Corner Discord Community - Discord.gg/Xieon](https://discord.gg/xieon) 
+Our approach is curiosity with caution. We encourage thoughtful experimentation, clear discussion of limitations, and respect for privacy and security.
 
-## XGC Featured Games 🕹️
+Explore the [public technology and crypto resource list](https://github.com/Xieons-Gaming-Corner/public/blob/main/cryptotools.md).
 
-While we're not just a "Pokemon Server," Pokemon is a big part of our identity. Here are some officially supported games:
+## Retro Gaming, Emulation & Preservation
+XGC welcomes discussion of classic games, emulators, save preservation, and responsible archival projects.
 
-> * FPS Games: Call of Duty, Halo, Doom
-> * Pokemon: From Red to Scarlet and Violet DLC
-> * Yu-Gi-Oh: TCG, Master Duel, Duel Links
-? * Who's that Pokemon: A text-based game in our Discord
-> * DOOM: The Shroom Slayer saga, connecting Doom and our Breloom mascot
-> * Emulation and ROM's: Supporting video game archiving, retro gaming, and discussions on ROM's & Emulators.
+Keep shared materials within community rules and applicable requirements. Do not use XGC to distribute unauthorized copyrighted game files; ask the team if you're unsure whether a resource is appropriate to share.
 
-## Artwork & Custom Region Merchandise 🎨
+## XGC After Dark
+XGC After Dark is a separate, opt-in area for members aged 18 and older, featuring mature artwork and discussion.
 
-Art is at our core, with a focus on creativity and expression - XGC is funded by its members - we don't simply want to take donations, but rather if possible offer perks, or thanks you in return including custom roles & icons in the XGC Discord server - as well as custom artwork from Mike or Dave -
+- Members must complete the community's age-confirmation and access process.
+- A phone-linked Twitch account is required under XGC's access rules.
+- Mature content must stay within designated adult spaces.
+- Age-restricted anime, manga, and art discussions require the appropriate access.
+- General community access does not automatically include After Dark.
 
-> * **Mike's Graphics:** From 3D printing to merch designs
-> * * Mike is currently heading up a project with XGC that is a FanMade Pokemon Inspired region - this region will be created in the imaginations of the minds of the users of Xieon's Gaming Corner - and brought to life through various artistic styles from Mike that range from digital art to physically 3d printed items, and various other artistic mediums. 
-> * **Xieon's AI Art:** Experimenting with AI to create anime characters basep on Pokemon traits
-> * * Xieon's artwork is intended for maturre audiences - and you must be 18 or older, verify your age, and opt in to the 18+ section of Xieon's Gaming Corner - 
+## Support XGC
+XGC is supported by its members. Donations help keep the community and its projects going, and we genuinely appreciate that support.
 
-## Advancing Technologies (AI / Crypto)
-XGC tries to stay on the bleeding edge of technology for both gaming, and broader applications outside of the gaming niche. Two large branches of the rapidbly advancing bleeding edge of tech include: 
-> * Artifical intelligence / machine learning / AGI / Neural Networking
-> * Crytocurrency including NFT's (both in use-case and discussion)  & associated cryptographical computational elements
-> * * These areas can be both exciting, and horrifying, open up new possibilities for experiences, and quickly end your ability to access or realize them - with such knowledge we try to approach these technologies with both awe & caution. We want our users to experience the bleeding edge of technology, while cautioning of the what should be obvious perils of walking on the bleeding edge of a knife - you might get cut - We will try to provide guidance, and tools within these novel tech fields
-> * * [Crypto Public Tool List & Addresses](https://github.com/Xieons-Gaming-Corner/public/blob/main/cryptotools.md)
+Where available, memberships may include community perks such as custom roles, icons, artwork, or other benefits. Check the current offering for details.
 
-## XGC Sponsors Only Repository 
-> * Sponsors of XGC will have access to a private repository within the XGC Organization Github - 
+Support can also mean sharing your time and skills: helping members, creating content, contributing code or graphics, hosting activities, or introducing others to the community.
 
-## XGC After Dark 🔞
+- [Support XGC on Patreon](https://www.patreon.com/cw/XieonsGamingCorner)
+- [Explore Affiliate Links](https://github.com/Xieons-Gaming-Corner/snippets/blob/main/sponsors/aflinks_invideo.ai.md)
 
-* For mature content enthusiasts, we have XGC After Dark, an exclusive section for our members aged 18 and above. To access XGC After Dark, you are required to have a phone linked to your Twitch for added protection.
-* XGC After Art Features mature artwork, and discussion of mature content, additionally you must confirm you age to access XGC's Anime & Manga discussions. 
+### Membership Resources
+Any sponsor-only resources or repository access depend on the current membership offering and applicable terms. Membership does not automatically include staff permissions, internal source code, or administrative access.
 
-Follow us on different platforms to stay updated and engaged:
+## Join the Community
+Looking for games, projects, creative collaboration, or a place to hang out? Start with the [official XGC Discord](https://discord.gg/Xieon).
 
-> - **Discord**: [Join our Discord community](https://discord.gg/xieon)
-> - **Twitter**: [Follow us on Twitter](https://twitter.com/XieonGaming)
-> - **GitHub**: [Explore our projects on GitHub](https://github.com/Xieons-Gaming-Corner)
-> - **YouTube**: [Subscribe to our YouTube channel](http://yt.xieon.co)
-> - **Twitch**: [Watch us on Twitch](http://twitch.xieon.co)
-> * **TikTok**: [Watch us on TikTok](https://tiktok.com/@XieonsGamingCorner)
+For help, contact the team through the server rather than relying on username colors to identify staff.
 
-## XGC Affiliate Links and Sponsors: 
-If you wish to help out XGC you can do so by taking part in our affiliate link programs with various other entities/companies/etc - and check out our sponsor section at the top of the main page. You can find [XGC Affiliate Links for Various Services](https://github.com/Xieons-Gaming-Corner/snippets/blob/main/sponsors/aflinks_invideo.ai.md) < right there. 
-
-
-
-## Special Thanks to other Developers: 
-[Link to Developer Credits/Thanks](https://github.com/Xieons-Gaming-Corner/public/blob/main/markdown_pages/developercredit.md)
-
-## Connect With Us through the XGC Ecosystem🌐
-![Card](https://github.com/Xieons-Gaming-Corner/.github/blob/main/profile/repository-open-graph-template.png)
-
-
-
-
+![Xieon's Gaming Corner community banner](https://github.com/Xieons-Gaming-Corner/.github/blob/main/profile/repository-open-graph-template.png)
