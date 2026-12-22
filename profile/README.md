@@ -1,4 +1,4 @@
-# LANDING ZONE: You've Been Cleared for Landing by XGC 🛬
+s# LANDING ZONE: You've Been Cleared for Landing by XGC 🛬
 
 Welcome to Xieon's Gaming Corner—a community of gamers, creators, artists, and developers brought together by good games, shared nostalgia, and the things we build together.
 
@@ -69,8 +69,7 @@ We value friendly competition, creativity, honest communication, and treating pe
 ### Community & Creative Roles
 | Member | Role |
 | :--- | :--- |
-| Steven | Pokémon GO Community Head |
-| Mike | Head of XGC Graphics / Owner-Founder of Netrealmz |
+\| Mike | Head of XGC Graphics / Owner-Founder of Netrealmz |
 
 ### Legacy Staff & Contributors
 | Member | Recognition |
