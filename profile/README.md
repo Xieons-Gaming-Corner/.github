@@ -1,4 +1,8 @@
-s# LANDING ZONE: You've Been Cleared for Landing by XGC 🛬
+# LANDING ZONE: You've Been Cleared for Landing by XGC 🛬
+
+<p align="center">
+  <img width="800" alt="Xieon's Gaming Corner origins" src="https://github.com/Xieons-Gaming-Corner/.github/blob/main/origins.webp?raw=true" />
+</p>
 
 Welcome to Xieon's Gaming Corner—a community of gamers, creators, artists, and developers brought together by good games, shared nostalgia, and the things we build together.
 
